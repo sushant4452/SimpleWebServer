@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="server" type="Java Scratch">
+    <option name="MAIN_CLASS_NAME" value="Server.java" />
+    <module name="WebServer" />
+    <option name="SCRATCH_FILE_URL" value="file://$PROJECT_DIR$/SingleThreaded/Server.java" />
+    <shortenClasspath name="NONE" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
